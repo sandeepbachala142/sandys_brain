@@ -13,13 +13,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01 Scripts/(C) New Bike - Dads Gift.md",
+                "file": "01 Scripts/Pillar 2 - Life Stories/(C) 1 Year Since I Left My IT Career Script.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "(C) New Bike - Dads Gift"
+              "title": "(C) 1 Year Since I Left My IT Career Script"
             }
           }
         ]
@@ -64,7 +64,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 330.5
+    "width": 200
   },
   "right": {
     "id": "2998eaf027a1c010",
@@ -112,7 +112,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 346.5
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -121,8 +122,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "488a8172bd4329ff",
+  "active": "5a95469da6986e71",
   "lastOpenFiles": [
+    "01 Scripts/Pillar 2 - Life Stories/(C) 1 Year Since I Left My IT Career Script.md.tmp.26692.6e16910b76b2",
+    "00 Ideas/(C) Sandy's Lines.md",
+    "01 Scripts/Pillar 2 - Life Stories/(C) 1 Year Since I Left My IT Career Script.md",
+    "01 Scripts/Pillar 2 - Life Stories/(C) Deepak - True Friend Script.md",
+    "01 Scripts/(C) New Bike - Dads Gift.md",
+    "01 Scripts/Pillar 2 - Life Stories/(C) 1 Year Since I Left My IT Career Script.md.tmp.26692.b968dd54c1f7",
+    "01 Scripts/Pillar 1 - Mindset & Value/(C) US Ae India Kanna Quality of Life Baguntadhi Script.md",
     "01 Scripts/Pillar 2 - Life Stories/(C) My Rental House Update in USA Script.md.tmp.4360.edd1129dfb9e",
     "01 Scripts/Pillar 2 - Life Stories/(C) My Rental House Update in USA Script.md.tmp.4360.4f1fe87c830e",
     "01 Scripts/Pillar 2 - Life Stories/(C) My Rental House Update in USA Script.md.tmp.4360.3602421d18d4",
@@ -130,23 +138,18 @@
     "01 Scripts/Pillar 2 - Life Stories/(C) My Rental House Update in USA Script.md.tmp.4360.2cb66bb01bd8",
     "01 Scripts/Pillar 2 - Life Stories/(C) My Rental House Update in USA Script.md",
     "01 Scripts/Pillar 2 - Life Stories/(C) My Rental House Update in USA Script.md.tmp.4360.f828fdc93c26",
-    "01 Scripts/Pillar 1 - Mindset & Value/(C) US Ae India Kanna Quality of Life Baguntadhi Script.md",
     "Claude prompts for audit/Prompts.md",
     "04 System/(C) Instagram Audit - Nov 2026.md",
     "04 System/(C) Instagram Audit - Nov 2026.md.tmp.18684.3c325b0fb96f",
     "00 Ideas/Motivation - Life Problems Are Common.md",
     "Claude prompts for audit",
     "01 Scripts/Pillar 1 - Mindset & Value/(C) US Ae India Kanna Quality of Life Baguntadhi Script.md.tmp.18684.994712394384",
-    "01 Scripts/Pillar 1 - Mindset & Value/(C) US Ae India Kanna Quality of Life Baguntadhi Script.md.tmp.18684.4edca8d9df79",
     "01 Scripts/Pillar 3 - My Life Now/(C) How Is Lucky After Moving Back Script.md",
-    "01 Scripts/Pillar 3 - My Life Now/(C) How Is Lucky After Moving Back Script.md.tmp.18684.550b5a8485ca",
     "03 Published/(C) Entha Dabbulato US Nunchi India Ki Vacchav.md",
     "02 In Production/(C) Entha Dabbulato US Nunchi India Ki Vacchav.md",
     "01 Scripts/(C) Entha Dabbulato US Nunchi India Ki Vacchav.md",
     "01 Scripts/(C) India in 5 Years - Its a Trap.md",
-    "01 Scripts/(C) New Bike - Dads Gift.md",
     "01 Scripts/Pillar 2 - Life Stories/(C) Stranger Changed My Life Script.md",
-    "01 Scripts/Pillar 2 - Life Stories/(C) Deepak - True Friend Script.md",
     "01 Scripts/Pillar 2 - Life Stories/(C) Should I Move Back Script.md",
     "03 Published/(C) Habit Tracker.md",
     "01 Scripts/Pillar 2 - Life Stories/(C) The Day We Decided to Move Back Script.md",
@@ -156,9 +159,7 @@
     "01 Scripts/(C) Habit Tracker.md",
     "00 Ideas/(C) What Money Actually Changes.md",
     "00 Ideas/(C) Idea Bank - Quick Ideas.md",
-    "00 Ideas/(C) Sandy's Lines.md",
     "01 Scripts/Pillar 2 - Life Stories/(C) Camping Script.md",
-    "03 Published/(C) Its My Birthday.md",
     "06 Attachments/try15FINAL.jpeg",
     "06 Attachments/try13FINAL.jpeg",
     "06 Attachments/try12FINAL.jpeg",
